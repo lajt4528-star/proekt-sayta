@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Кафе «Умно и Вкусно» — для студентов</title>
+  
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+       <div class="logo">
+  <a href="index.html">
+    <img 
+      src="img/логотип.PNG" 
+      alt="Логотип кафе Умно и Вкусно — студенты за столом" 
+      width="160" 
+      height="60"
+    >
+      </a>
+    </div>
+      
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Главная</a></li>
+          <li><a href="menu.html">Меню</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Кафе для студентов</h1>
+        <p>Уютно, вкусно, недорого и всегда Wi-Fi</p>
+      </div>
+    </section>
+
+    <section class="menu-preview">
+      <div class="container">
+        <h2>Меню для студентов</h2>
+        <div class="cards">
+          <div class="card">
+            <div class="card-icon">🥐</div>
+            <h3>Завтраки</h3>
+            <p>Сытные и полезные варианты, чтобы зарядиться на весь день лекций</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🍲</div>
+            <h3>Обед</h3>
+            <p>Бизнес-ланчи по студенческим ценам с супом, горячим и напитком</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🍳</div>
+            <h3>Ужин</h3>
+            <p>Лёгкие и сытные блюда + десерты для вечерних посиделок</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">☕</div>
+            <h3>Напитки</h3>
+            <p>Кофе, чай, лимонады, смузи — берём с собой или пьём у нас</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-preview">
+      <div class="container">
+        <div class="about-flex">
+          <div class="about-text">
+            <h2>О нас</h2>
+            <p>Мы создали место, где <strong>студенты</strong> могут учиться, работать над проектами, встречаться с одногруппниками и при этом нормально питаться — без огромных цен и пафоса.</p>
+            <p>Тихая музыка, розетки почти везде, быстрый Wi-Fi, большие столы и приятное освещение — всё для того, чтобы вы могли задержаться у нас подольше.</p>
+            <a href="about.html" class="btn">Подробнее о нас →</a>
+          </div>
+          <div class="about-img">
+            <img src="img/студенты.PNG">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feedback">
+      <div class="container">
+        <h2>Оставить заявку / пожелание</h2>
+        <form class="form" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" placeholder="Как вас зовут?" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Телефон или Telegram</label>
+            <input type="tel" id="phone" name="phone" placeholder="+7 или @username" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="5" placeholder="Что хотите сказать?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-submit">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <h3>Кафе «Умно и Вкусно»</h3>
+          <p>Уютное место для студентов</p>
+        </div>
+        <div>
+          <h3>Контакты</h3>
+          <p>ул. Фрунзе, 2в, Симферополь</p>
+<p><a href="tel:+7025459676">+7 (025) 45-96-76</a></p>
+        </div>
+        <div>
+          <h3>Мы в соцсетях</h3>
+          <div class="social">
+            <a href="https://facebook.com" target="_blank">FB</a>
+            <a href="https://instagram.com" target="_blank">IG</a>
+            <a href="https://youtube.com" target="_blank">YT</a>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">© 2025–2026 Кафе для студентов. Сделано с кофе и зачётами.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
